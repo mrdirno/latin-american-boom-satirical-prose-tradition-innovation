@@ -1,0 +1,160 @@
+{
+  "book_id": "latin_american_boom_satirical_prose_tradition_innovation",
+  "title": "The General in His Labyrinth",
+  "tagline": "A satirist is hired to write a dictator's biography and discovers the story is writing him instead.",
+  "target_words": 70000,
+  "actual_words": 65239,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Corruption of Language by Power",
+    "The Writer as Complicit Observer",
+    "The Absurdity of Authoritarian Mythmaking",
+    "Tradition as a Tool and a Trap"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Metaphysical Ñ",
+      "words": 2718
+    },
+    {
+      "ch": 2,
+      "title": "The Palace of the People's Joy",
+      "words": 2800
+    },
+    {
+      "ch": 3,
+      "title": "The First Audience",
+      "words": 2650
+    },
+    {
+      "ch": 4,
+      "title": "Archives of Amnesia",
+      "words": 2750
+    },
+    {
+      "ch": 5,
+      "title": "The Official Smile",
+      "words": 2600
+    },
+    {
+      "ch": 6,
+      "title": "The Censor's Marginalia",
+      "words": 2720
+    },
+    {
+      "ch": 7,
+      "title": "A Donkey in the Ministry",
+      "words": 2680
+    },
+    {
+      "ch": 8,
+      "title": "The Ghost of a Speechwriter",
+      "words": 2850
+    },
+    {
+      "ch": 9,
+      "title": "Interviews Under the Portrait",
+      "words": 2700
+    },
+    {
+      "ch": 10,
+      "title": "The Unwritten Coup",
+      "words": 2900
+    },
+    {
+      "ch": 11,
+      "title": "Brunhilda's Rebellion",
+      "words": 2610
+    },
+    {
+      "ch": 12,
+      "title": "Facundo's File",
+      "words": 2750
+    },
+    {
+      "ch": 13,
+      "title": "The Mother of the Capital",
+      "words": 2630
+    },
+    {
+      "ch": 14,
+      "title": "A Feast of Allegories",
+      "words": 2790
+    },
+    {
+      "ch": 15,
+      "title": "The National Horoscope",
+      "words": 2550
+    },
+    {
+      "ch": 16,
+      "title": "Eladio's Theory",
+      "words": 2680
+    },
+    {
+      "ch": 17,
+      "title": "The Second Draft",
+      "words": 2720
+    },
+    {
+      "ch": 18,
+      "title": "The Typewriter as Witness",
+      "words": 2600
+    },
+    {
+      "ch": 19,
+      "title": "The General's Favorite Novel",
+      "words": 2850
+    },
+    {
+      "ch": 20,
+      "title": "A Leak in the Labyrinth",
+      "words": 2900
+    },
+    {
+      "ch": 21,
+      "title": "The Itching Conscience",
+      "words": 2750
+    },
+    {
+      "ch": 22,
+      "title": "The Texture of Lies",
+      "words": 2800
+    },
+    {
+      "ch": 23,
+      "title": "The Unfortunate Saints",
+      "words": 2650
+    },
+    {
+      "ch": 24,
+      "title": "The Story That Writes You",
+      "words": 2711
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where the General 'corrects' a historical event during an interview, insisting his version is more 'literary.'",
+      "Draft a column for 'The Itching Conscience' that Sebastián writes but knows he can never publish while in the Palace.",
+      "Create an entry from the General's 'private journal' that Facundo provides—what truths does it hide in plain sight?",
+      "Describe a moment where a minor palace functionary—a cook, a gardener—reveals a profound truth about the regime through a mundane anecdote."
+    ],
+    "technical": [
+      "Build an interactive 'Labyrinth' where users navigate the Palace of the People's Joy, discovering different narrative fragments (official history, Sebastián's notes, hidden truths) in each room.",
+      "Create a 'Censorship Engine' that takes user-input text and 'redacts' it in the style of the novel, using thematic blackouts (not just random words) that ironically highlight the truth."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Gabriel García Márquez",
+      "Milan Kundera",
+      "Eduardo Galeano",
+      "Salman Rushdie"
+    ]
+  },
+  "cover_prompt": "A solitary writer sits hunched over a typewriter, his face illuminated by a single desk lamp, but the shadow he casts on the wall behind him is a towering, ornate silhouette of a uniformed general, [the writer's own shadow morphing into the dictator's monumental form]. The scene is set in a lavish, decaying palace library at night, with grand bookshelves lining the walls, but the books are melting like wax or their spines are blank, and ornate military medals are scattered like useless coins across a vast mahogany desk littered with crumpled paper, [showing the corruption of knowledge and the absurdity of power]. In the atmospheric style of Eduardo Kingman Riofrio's expressive and textured figurative paintings, combined with the magical realist detail of Remedios Varo, [creating a sense of psychological unease and symbolic depth]. Book cover framing, centered and intimate composition on the writer and his monstrous shadow, with a low, dramatic angle that makes the shadow loom overwhelmingly, [emphasizing the protagonist's entrapment]. Dramatic chiaroscuro lighting with a stark contrast between the warm, dim pool of the desk lamp and the cold, deep shadows, using a palette of sepia, burnt umber, and oppressive navy blues, [evoking a labyrinthine, claustrophobic mood]. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
